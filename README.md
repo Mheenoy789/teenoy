@@ -13,7 +13,7 @@
 ## ความต้องการของระบบ (System Requirements)
 
 - Google Chrome (เวอร์ชันล่าสุด) บน Windows 10 / 11
-- สำหรับฟีเจอร์ Mobile Bot: เปิดใช้งาน USB Debugging (ADB) และเชื่อมต่อมือถือ Android
+- สำหรับฟีเจอร์ 
 
 ## วิธีติดตั้งและอัปเดต (Installation & Update)
 
