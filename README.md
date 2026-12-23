@@ -1,4 +1,4 @@
-# Teenoy Automation All-in-One
+# Teenoy 
 
 เครื่องมือช่วยจัดการคอนเทนต์ Affiliate และระบบอัตโนมัติครบวงจร (Chrome Extension + Local Mobile Bridge) สำหรับดึงข้อมูลสินค้า สร้างสคริปต์และสื่อ AI รวมถึงช่วยจัดการคิวโพสต์ข้ามแพลตฟอร์ม
 
