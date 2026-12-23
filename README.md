@@ -1,7 +1,6 @@
 # Teenoy 
 
-เครื่องมือช่วยจัดการคอนเทนต์ Affiliate และระบบอัตโนมัติครบวงจร (Chrome Extension + Local Mobile Bridge) สำหรับดึงข้อมูลสินค้า สร้างสคริปต์และสื่อ AI รวมถึงช่วยจัดการคิวโพสต์ข้ามแพลตฟอร์ม
-
+เครื่องมือช่วยจัดการ
 ## ความสามารถหลัก (Features)
 
 - **Product Importer & Smart Filter:** ดึงข้อมูล
@@ -13,7 +12,7 @@
 ## ความต้องการของระบบ (System Requirements)
 
 - Google Chrome (เวอร์ชันล่าสุด) บน Windows 10 / 11
-- สำหรับฟีเจอร์ 
+- สำหรับฟีเจอร์ Mobile Bot: เปิดใช้งาน USB Debugging (ADB) และเชื่อมต่อมือถือ Android
 
 ## วิธีติดตั้งและอัปเดต (Installation & Update)
 
