@@ -4,11 +4,11 @@
 
 ## ความสามารถหลัก (Features)
 
-- **Product Importer & Smart Filter:** ดึงข้อมูลสินค้าและคัดกรองสินค้าขายดีพร้อมจัดการ Sub ID
-- **AI Content Studio:** สร้างสคริปต์และ Prompt สำหรับผลิตคลิปวิดีโอด้วย AI รองรับหลายสไตล์
-- **Multi-Platform Queue:** จัดการคิวโพสต์และคอมเมนต์ลิงก์ Affiliate อัตโนมัติ (Facebook Reels/Feed, Instagram Reels, TikTok, YouTube Shorts)
-- **Mobile Bridge Automation:** เชื่อมต่อบอทมือถือสำหรับโพสต์ Shopee Video พร้อมระบบตรวจสอบสถานะและกู้คืนหน้าจออัตโนมัติ
-- **1-Click Online Update:** ระบบตรวจสอบและอัปเดตเวอร์ชันใหม่อัตโนมัติผ่านตัวส่วนขยาย
+- **Product Importer & Smart Filter:** ดึงข้อมูล
+- **AI Content Studio:** สร้างสคริปต์และ Prompt สำหรับผลิต
+- **Multi-Platform Queue:** จัดการ
+- **Mobile Bridge Automation:** เชื่อมต่อ
+- **1-Click Online Update:** ระบบตรวจสอบ
 
 ## ความต้องการของระบบ (System Requirements)
 
@@ -17,11 +17,11 @@
 
 ## วิธีติดตั้งและอัปเดต (Installation & Update)
 
-1. ดาวน์โหลดไฟล์แพ็กเกจเวอร์ชันล่าสุดจากหน้า **[Releases](https://github.com/TeenoyAutomation289/teenoy/releases)**
-2. แตกไฟล์ `.zip` ไปยังโฟลเดอร์ที่ต้องการใช้งานบนเครื่อง
-3. เปิด Google Chrome ไปที่ `chrome://extensions/` และเปิดโหมด **Developer mode**
+1. ดาวน์โหลด **[Releases](https://github.com/TeenoyAutomation289/teenoy/releases)**
+2. แตกไฟล์ `.zip` ไปยังโฟลเดอร์ที่ต้องการ
+3. เปิด Google Chrome ไปที่ `chrome://extensions/` 
 4. กด **Load unpacked** แล้วเลือกโฟลเดอร์ที่แตกไฟล์ไว้
-5. หากใช้งาน Mobile Bot ให้ดับเบิลคลิกไฟล์ `install_autostart.bat` ภายในโฟลเดอร์ (ระบบจะปิดบอทเดิมที่ค้างอยู่และเริ่มตัวใหม่ให้อัตโนมัติ)
+5. หากใช้งาน
 
 ## การอัปเดตเวอร์ชัน (Release History)
 
